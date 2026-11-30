@@ -268,4 +268,4 @@ Maintained by **FilipooSVK**.
 
 # 📄 License
 
-MIT License. See `LICENSE` for details.
+Apache License. See `LICENSE` for details.
