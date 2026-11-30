@@ -43,13 +43,17 @@ The installer automatically:
 ### macOS / Linux (Bash)
 
 ```bash
+
 curl -fsSL https://raw.githubusercontent.com/FilipooSVK/claude-skills-installer/main/install.sh | bash
+
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
+
 irm https://raw.githubusercontent.com/FilipooSVK/claude-skills-installer/main/install.ps1 | iex
+
 ```
 
 ---
